@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Panel Administrativo | Studio 13</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body class="admin-body">
+
+  <!-- PANEL DE BIENVENIDA (Login) -->
+  <div id="loginView" class="view-container active">
+    <div class="login-container">
+      <div class="login-card">
+        <img src="/logo1.PNG" alt="Studio 13" class="login-logo" width="80">
+        <h1>Studio 13</h1>
+        <p class="login-subtitle">Panel Administrativo</p>
+        
+        <form id="loginForm" class="form">
+          <div class="form-group">
+            <label for="loginEmail">Correo:</label>
+            <input type="email" id="loginEmail" name="email" required placeholder="admin@studio13.com">
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Contraseña:</label>
+            <input type="password" id="loginPassword" name="password" required placeholder="••••••••">
+          </div>
+          <button type="submit" class="btn btn-primary">Acceder</button>
+          <div id="loginMessage" class="message" hidden></div>
+        </form>
+
+        <div class="login-help">
+          <p><strong>Demo:</strong> admin@studio13.com / admin123</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PANEL PRINCIPAL (Dashboard) -->
+  <div id="dashboardView" class="view-container" hidden>
+    <div class="admin-layout">
+      <!-- Sidebar -->
+      <aside class="admin-sidebar">
+        <div class="sidebar-header">
+          <img src="/logo1.PNG" alt="Studio 13" width="45">
+          <div>
+            <h3>Studio 13</h3>
+            <span class="sidebar-role">Admin</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <button type="button" class="nav-item active" data-section="dashboard">
+            <span class="icon">📊</span> Dashboard
+          </button>
+          
+          <div class="nav-group-title">Galería</div>
+          <button type="button" class="nav-item" data-section="portafolio">
+            <span class="icon">📸</span> Portafolio
+          </button>
+          <button type="button" class="nav-item" data-section="novedades">
+            <span class="icon">📰</span> Novedades
+          </button>
+
+          <div class="nav-group-title">Contenido</div>
+          <button type="button" class="nav-item" data-section="servicios">
+            <span class="icon">⚙️</span> Servicios
+          </button>
+          <button type="button" class="nav-item" data-section="colorimetria">
+            <span class="icon">🎨</span> Colorimetría
+          </button>
+
+          <div class="nav-group-title">Sistema</div>
+          <button type="button" id="logoutBtn" class="nav-item logout-btn">
+            <span class="icon">🚪</span> Salir
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <label class="theme-toggle">
+            <input type="checkbox" id="themeToggle">
+            <span>Modo oscuro</span>
+          </label>
+        </div>
+      </aside>
+
+      <!-- Contenido Principal -->
+      <main class="admin-main">
+        <!-- Header -->
+        <header class="admin-header">
+          <div>
+            <h1 id="pageTitle">Dashboard</h1>
+            <p id="pageSubtitle" class="page-subtitle"></p>
+          </div>
+          <div class="header-actions">
+            <button type="button" id="newItemBtn" class="btn btn-primary" hidden>
+              <span>+ Nuevo</span>
+            </button>
+            <a href="/" target="_blank" class="btn btn-secondary" title="Ver sitio">
+              <span>Sitio ↗</span>
+            </a>
+          </div>
+        </header>
+
+        <!-- Dashboard Section -->
+        <section id="dashboardSection" class="content-section">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-label">Total Portafolios</div>
+              <div class="stat-value" id="statPortafolios">0</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Total Novedades</div>
+              <div class="stat-value" id="statNovedades">0</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Servicios Activos</div>
+              <div class="stat-value" id="statServicios">0</div>
+            </div>
+          </div>
+          <div class="dashboard-info">
+            <h3>Bienvenido</h3>
+            <p>Usa el menú lateral para navegar entre las secciones del panel administrativo de Studio 13.</p>
+          </div>
+        </section>
+
+        <!-- Content Section -->
+        <section id="contentSection" class="content-section" hidden>
+          <div class="section-header">
+            <h2 id="sectionTitle">Contenido</h2>
+            <div class="section-actions">
+              <input type="text" id="searchInput" class="search-box" placeholder="Buscar...">
+              <button type="button" id="addNewBtn" class="btn btn-primary">+ Nuevo Elemento</button>
+            </div>
+          </div>
+
+          <div id="contentList" class="content-list"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- MODAL DE EDICIÓN -->
+  <div id="editModal" class="modal" hidden>
+    <div class="modal-overlay" data-close-modal></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modalTitle">Editar Elemento</h2>
+        <button type="button" class="modal-close" data-close-modal>✕</button>
+      </div>
+
+      <form id="editForm" class="form">
+        <div class="form-group">
+          <label for="elementTitle">Título:</label>
+          <input type="text" id="elementTitle" required placeholder="Título del elemento">
+        </div>
+
+        <div class="form-group">
+          <label for="elementCategory">Categoría:</label>
+          <select id="elementCategory" required>
+            <option value="">Selecciona una categoría</option>
+            <option value="retrato">Retrato</option>
+            <option value="evento">Evento</option>
+            <option value="social">Social</option>
+            <option value="colorimetria">Colorimetría</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="elementDescription">Descripción:</label>
+          <textarea id="elementDescription" rows="4" placeholder="Descripción breve"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="elementImage">Imagen:</label>
+          <input type="file" id="elementImage" accept="image/*">
+          <div id="imagePreview" class="image-preview" hidden>
+            <img id="previewImg" src="" alt="Preview">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>
+            <input type="checkbox" id="elementPublished">
+            Publicado
+          </label>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Guardar</button>
+          <button type="button" class="btn btn-secondary" data-close-modal>Cancelar</button>
+        </div>
+
+        <div id="formMessage" class="message" hidden></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/admin/admin.js" defer></script>
+</body>
+</html>
+
+  <section id="app-view" class="admin-panel dashboard-panel" hidden>
+    <header class="admin-header">
+      <div class="header-branding">
+        <h1 id="view-title">Dashboard</h1>
+      </div>
+      <div class="header-actions">
+        <div class="search-bar">
+          <input type="text" placeholder="Buscar en la colección...">
+        </div>
+        <a href="/" target="_blank" class="btn-icon" title="Ver sitio público">↗</a>
+        <button type="button" id="btn-logout" class="btn-icon" title="Salir">⏻</button>
+      </div>
+    </header>
+
+    <div class="admin-shell">
+      <aside class="admin-sidebar">
+        <div class="sidebar-brand">
+          <img src="/logo1.PNG" alt="Logo" width="45">
+          <div class="brand-text">
+            <span class="brand-name">Studio 13</span>
+            <span class="brand-tag">Premium Edition</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <button type="button" class="active" data-route="dashboard" aria-current="page">
+            <span class="nav-ico">◇</span> Dashboard
+          </button>
+
+          <div class="nav-group">Fotografía</div>
+          <button type="button" data-route="studio13">
+            <span class="nav-ico">📸</span> Studio 13
+          </button>
+
+          <div class="nav-group">Línea Cultural</div>
+          <button type="button" data-route="colorimetria">
+            <span class="nav-ico">🎨</span> Colorimetría
+          </button>
+          <button type="button" data-route="artists">
+            <span class="nav-ico">👤</span> Artistas
+          </button>
+          <button type="button" data-route="collections">
+            <span class="nav-ico">📚</span> Colecciones
+          </button>
+
+          <div class="nav-group">Análisis</div>
+          <button type="button" data-route="stats">
+            <span class="nav-ico">📈</span> Estadísticas
+          </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <label class="theme-switch" title="Cambiar ambiente visual">
+            <input type="checkbox" id="theme-dark">
+            <span>Modo Oscuro (Champagne)</span>
+          </label>
+          <div class="user-profile">
+            <div class="user-avatar" id="user-initials">AD</div>
+            <div class="user-info">
+              <span id="user-email">admin@studio13.pe</span>
+              <span class="user-role">Editor Principal</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="admin-main" id="main-content">
+        <div class="loading-state">Cargando experiencia editorial...</div>
+      </main>
+    </div>
+  </section>
+
+  <!-- MODAL EDITORIAL PREMIUM -->
+  <div id="item-modal" class="modal" hidden>
+    <div class="modal-dialog editorial-layout">
+      <!-- Previsualización Artística -->
+      <div class="modal-preview">
+        <div class="preview-sticky">
+          <span class="preview-label">Live Preview</span>
+          <div id="live-preview-card" class="content-card" style="max-width: 320px; margin: 0 auto;">
+            <div class="card-media"><img id="image-preview" src="/logo1.PNG" alt="Preview"></div>
+            <div class="card-info">
+              <span id="prev-tag" class="card-tag">CATEGORÍA</span>
+              <h4 id="prev-title" class="card-title">Título de la Obra</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulario de Gestión -->
+      <div class="modal-form-container">
+        <h2 id="modal-title">Nueva Entrada</h2>
+        <form id="item-form">
+          <input type="hidden" id="item-section">
+          
+          <label class="form-field">
+            <span>Título de la Obra</span>
+            <input type="text" id="item-title" required placeholder="Ej: Atardecer en el Ucayali">
+          </label>
+
+          <label class="form-field">
+            <span>Categoría</span>
+            <select id="item-category" required></select>
+          </label>
+
+          <label class="form-field">
+            <span>Imagen del Archivo</span>
+            <input type="file" id="item-image" accept="image/*">
+          </label>
+
+          <div class="form-actions" style="margin-top: 32px;">
+            <button type="submit" id="btn-save" class="btn btn-primary">Guardar en Colección</button>
+            <button type="button" id="btn-cancel" class="btn btn-ghost">Cancelar</button>
+          </div>
+          <p id="form-message" class="message" hidden></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="/js/supabase-config.js" defer></script>
+  <script src="/js/cloudinary-config.js" defer></script>
+  <script src="/js/studio-utils.js" defer></script>
+  <script src="/js/categories.js" defer></script>
+  <script src="/js/supabase-client.js" defer></script>
+  <script src="/js/cloudinary-client.js" defer></script>
+  <script src="/admin/admin.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacto - Studio 13: Formulario de cotización, datos de contacto, ubicación y horarios en Pucallpa.">
+  <meta name="keywords" content="contacto Studio 13, cotización fotografía, formulario de contacto">
+  <meta property="og:title" content="Contacto | Studio 13">
+  <meta property="og:description" content="Contacta a Studio 13 para cotizaciones y consultas">
+  <meta property="og:type" content="website">
+  <title>Contacto | Studio 13 - Solicita Cotización</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="/logo1.PNG">
+  <link rel="icon" href="/camera.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="site-nav" id="nav" role="navigation" aria-label="Navegación principal">
+      <a class="brand" href="/" aria-label="Studio 13 - Inicio">
+        <img src="/logo1.PNG" alt="Studio 13" width="95" height="95" loading="eager">
+      </a>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="main-menu" aria-label="Abrir menú">Menú</button>
+      <div class="menu" id="main-menu" role="menubar">
+        <a href="/" class="nav-link" data-nav-target="inicio" role="menuitem">Inicio</a>
+        <a href="/pages/portafolio.html" class="nav-link" data-nav-target="portafolio" role="menuitem">Portafolio</a>
+        <a href="/pages/servicios.html" class="nav-link" data-nav-target="servicios" role="menuitem">Servicios</a>
+        <a href="/pages/colorimetria.html" class="nav-link" data-nav-target="colorimetria" role="menuitem">Colorimetría</a>
+        <a href="/pages/novedades.html" class="nav-link" data-nav-target="novedades" role="menuitem">Novedades</a>
+      </div>
+      <a class="nav-cta" href="/pages/contacto.html" aria-label="Ir a contacto" class="active">Contacto</a>
+    </nav>
+  </header>
+
+  <main style="padding-top: 120px;">
+    <!-- Hero pequeño -->
+    <section class="section light" style="text-align: center; padding-top: 60px; padding-bottom: 40px;">
+      <div style="max-width: var(--max-width); margin: 0 auto;">
+        <h1 style="margin-bottom: 16px;">Contacta con nosotros</h1>
+        <p style="color: #666; max-width: 600px; margin: 0 auto; font-size: 18px; line-height: 1.7;">Estamos listos para escuchar tu proyecto. Completa el formulario o contáctanos directamente.</p>
+      </div>
+    </section>
+
+    <!-- Contenido principal -->
+    <section class="section light">
+      <div style="max-width: var(--max-width); margin: 0 auto;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;">
+          
+          <!-- Formulario -->
+          <div>
+            <h2 style="margin-bottom: 30px;">Solicitud de Cotización</h2>
+            <form id="main-contact-form" class="contact-form" method="POST" novalidate style="display: flex; flex-direction: column; gap: 20px;">
+              <div class="form-field">
+                <label for="contact-name">Nombre *</label>
+                <input id="contact-name" name="name" type="text" placeholder="Tu nombre completo" autocomplete="name" required aria-required="true">
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Email *</label>
+                <input id="contact-email" name="email" type="email" placeholder="tu@email.com" autocomplete="email" required aria-required="true">
+              </div>
+
+              <div class="form-field">
+                <label for="contact-phone">Teléfono *</label>
+                <input id="contact-phone" name="phone" type="tel" placeholder="+51 986 627 685" autocomplete="tel" required aria-required="true">
+              </div>
+
+              <div class="form-field">
+                <label for="contact-service">Servicio Requerido *</label>
+                <select id="contact-service" name="service" required aria-required="true">
+                  <option value="">Selecciona un servicio</option>
+                  <option value="Retrato premium">Retrato premium</option>
+                  <option value="Evento social">Evento social</option>
+                  <option value="Fotografía corporativa">Fotografía corporativa</option>
+                  <option value="Colorimetría Amazónica">Colorimetría Amazónica</option>
+                  <option value="Producción creativa">Producción creativa</option>
+                  <option value="Otro">Otro</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-date">Fecha Tentativa *</label>
+                <input id="contact-date" name="date" type="date" required aria-required="true">
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">Mensaje</label>
+                <textarea id="contact-message" name="message" placeholder="Cuéntanos más sobre tu proyecto..." style="padding: 12px 16px; border: 1px solid rgba(17, 17, 17, 0.1); border-radius: 8px; background: #ffffff; font-family: var(--font-body); font-size: 14px; resize: vertical; min-height: 100px; transition: border-color 0.25s;"></textarea>
+              </div>
+
+              <button type="submit" class="btn primary" style="margin-top: 10px;">Enviar por WhatsApp</button>
+              <p style="font-size: 12px; color: #999; margin-top: 10px;">* Campos requeridos. Al enviar, abriremos WhatsApp con tu mensaje.</p>
+            </form>
+          </div>
+
+          <!-- Información de contacto -->
+          <div>
+            <h2 style="margin-bottom: 30px;">Información de Contacto</h2>
+
+            <!-- Teléfono -->
+            <div style="margin-bottom: 40px;">
+              <h4 style="color: var(--red); margin-bottom: 12px; text-transform: uppercase; font-size: 12px; letter-spacing: 0.05em;">Teléfono / WhatsApp</h4>
+              <p style="font-size: 18px; font-weight: 600; margin-bottom: 8px;">
+                <a href="tel:+51986627685" style="color: #111; text-decoration: none; transition: color 0.3s;" data-contact="phone">+51 986 627 685</a>
+              </p>
+              <p style="color: #666; font-size: 14px;">Disponible en horario de atención</p>
+            </div>
+
+            <!-- Email -->
+            <div style="margin-bottom: 40px;">
+              <h4 style="color: var(--red); margin-bottom: 12px; text-transform: uppercase; font-size: 12px; letter-spacing: 0.05em;">Email</h4>
+              <p style="font-size: 16px; margin-bottom: 8px;">
+                <a href="mailto:studio13@gmail.com" style="color: #111; text-decoration: none; transition: color 0.3s;" data-contact="email">studio13@gmail.com</a>
+              </p>
+              <p style="color: #666; font-size: 14px;">Respondemos en máximo 24 horas</p>
+            </div>
+
+            <!-- Ubicación -->
+            <div style="margin-bottom: 40px;">
+              <h4 style="color: var(--red); margin-bottom: 12px; text-transform: uppercase; font-size: 12px; letter-spacing: 0.05em;">Ubicación</h4>
+              <p style="font-size: 16px; font-weight: 600; margin-bottom: 8px;" data-contact="address">Pucallpa, Ucayali, Perú</p>
+              <p style="color: #666; font-size: 14px;">Zona urbana central</p>
+            </div>
+
+            <!-- Horario -->
+            <div style="margin-bottom: 40px;">
+              <h4 style="color: var(--red); margin-bottom: 12px; text-transform: uppercase; font-size: 12px; letter-spacing: 0.05em;">Horario de Atención</h4>
+              <ul style="list-style: none; gap: 8px; display: flex; flex-direction: column;">
+                <li style="font-size: 14px;">
+                  <strong>Lunes a Viernes:</strong>
+                  <span data-contact="schedule-weekdays"> 10:00 - 18:00</span>
+                </li>
+                <li style="font-size: 14px;">
+                  <strong>Sábados:</strong>
+                  <span data-contact="schedule-saturday"> 12:00 - 17:00</span>
+                </li>
+                <li style="font-size: 14px; color: #999;">Domingos y festivos: Cerrado</li>
+              </ul>
+            </div>
+
+            <!-- Redes sociales -->
+            <div style="border-top: 1px solid rgba(17, 17, 17, 0.1); padding-top: 30px;">
+              <h4 style="color: var(--red); margin-bottom: 16px; text-transform: uppercase; font-size: 12px; letter-spacing: 0.05em;">Síguenos</h4>
+              <div class="social-links" style="gap: 16px;">
+                <a href="#" data-social="facebook" target="_blank" rel="noopener noreferrer" style="color: #111; text-decoration: none; font-weight: 600; transition: color 0.3s;">Facebook</a>
+                <a href="#" data-social="instagram" target="_blank" rel="noopener noreferrer" style="color: #111; text-decoration: none; font-weight: 600; transition: color 0.3s;">Instagram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tipos de proyecto -->
+    <section class="section dark" style="background: linear-gradient(135deg, rgba(195, 13, 24, 0.1), rgba(31, 122, 85, 0.08));">
+      <div style="max-width: var(--max-width); margin: 0 auto;">
+        <h2 style="color: #ffffff; margin-bottom: 40px; text-align: center;">¿No sabes cómo describirlo?</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+          <div style="padding: 20px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px;">
+            <p style="color: var(--champagne); font-weight: 600; margin-bottom: 8px;">👤 Tengo un negocio personal</p>
+            <p style="color: rgba(255, 255, 255, 0.7); font-size: 14px;">Necesito retratos profesionales y contenido para mis redes sociales.</p>
+          </div>
+          <div style="padding: 20px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px;">
+            <p style="color: var(--champagne); font-weight: 600; margin-bottom: 8px;">💒 Es un evento especial</p>
+            <p style="color: rgba(255, 255, 255, 0.7); font-size: 14px;">Quiero cobertura profesional de mi boda, quinceaños o celebración importante.</p>
+          </div>
+          <div style="padding: 20px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px;">
+            <p style="color: var(--champagne); font-weight: 600; margin-bottom: 8px;">🏢 Necesito contenido corporativo</p>
+            <p style="color: rgba(255, 255, 255, 0.7); font-size: 14px;">Fotografías para mi empresa, marca o proyecto con estándar internacional.</p>
+          </div>
+          <div style="padding: 20px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px;">
+            <p style="color: var(--champagne); font-weight: 600; margin-bottom: 8px;">🎨 Es un proyecto creativo</p>
+            <p style="color: rgba(255, 255, 255, 0.7); font-size: 14px;">Tengo una idea creativa que requiere dirección visual, concepto y producción.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="footer-cta">
+        <span class="kicker" style="color: var(--champagne);">Cotización</span>
+        <h2>Hagamos visible tu próxima historia.</h2>
+        <p>Completa esta solicitud y abriremos WhatsApp con un mensaje profesional listo para enviar al equipo de Studio 13.</p>
+        <form id="whatsapp-form" class="contact-form" method="POST" novalidate>
+          <div class="form-field">
+            <label for="footer-name">Nombre</label>
+            <input id="footer-name" name="name" type="text" placeholder="Tu nombre completo" autocomplete="name" required aria-required="true">
+          </div>
+          <div class="form-field">
+            <label for="footer-phone">Teléfono</label>
+            <input id="footer-phone" name="phone" type="tel" placeholder="+51" autocomplete="tel" required aria-required="true">
+          </div>
+          <div class="form-field">
+            <label for="footer-service">Servicio</label>
+            <select id="footer-service" name="service" required aria-required="true">
+              <option value="">Selecciona un servicio</option>
+              <option value="Retrato premium">Retrato premium</option>
+              <option value="Evento social">Evento social</option>
+              <option value="Fotografía corporativa">Fotografía corporativa</option>
+              <option value="Colorimetría Amazónica">Colorimetría Amazónica</option>
+              <option value="Producción creativa">Producción creativa</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="footer-date">Fecha tentativa</label>
+            <input id="footer-date" name="date" type="date" required aria-required="true">
+          </div>
+          <button class="btn primary" type="submit">Enviar por WhatsApp</button>
+        </form>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h3>Navegación</h3>
+          <ul role="list">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/pages/portafolio.html">Portafolio</a></li>
+            <li><a href="/pages/servicios.html">Servicios</a></li>
+            <li><a href="/pages/colorimetria.html">Colorimetría</a></li>
+            <li><a href="/pages/novedades.html">Novedades</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul role="list">
+            <li><a href="tel:+51986627685" data-contact="phone">+51 986 627 685</a></li>
+            <li><a href="mailto:studio13@gmail.com" data-contact="email">studio13@gmail.com</a></li>
+            <li><span data-contact="address">Pucallpa, Ucayali, Perú</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Horario</h3>
+          <ul role="list">
+            <li><span data-contact="schedule-weekdays">Lun - Vie: 10:00 - 18:00</span></li>
+            <li><span data-contact="schedule-saturday">Sab: 12:00 - 17:00</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Redes</h3>
+          <div class="social-links">
+            <a href="#" data-social="facebook" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="#" data-social="instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Studio 13. Todos los derechos reservados.</span>
+      <div class="footer-links">
+        <a href="#privacy">Privacidad</a>
+        <a href="#terms">Términos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/config.js" defer></script>
+  <script src="/js/navigation.js" defer></script>
+  <script src="/js/forms.js" defer></script>
+  <script src="/js/animations.js" defer></script>
+</body>
+</html>

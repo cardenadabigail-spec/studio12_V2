@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Colorimetría Amazónica - Galería de arte, paletas y obra visual de Studio 13 en Pucallpa.">
+  <meta name="keywords" content="colorimetría amazónica, arte, galería, cultura visual, Studio 13">
+  <meta property="og:title" content="Colorimetría Amazónica | Studio 13">
+  <meta property="og:description" content="Galería de arte y cultura visual amazónica de Studio 13">
+  <meta property="og:type" content="website">
+  <title>Colorimetría Amazónica | Studio 13 - Arte Visual</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="/logo1.PNG">
+  <link rel="icon" href="/camera.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <style>
+    .faq { display: grid; gap: 16px; }
+    .faq-item { border: 1px solid rgba(17, 17, 17, 0.1); border-radius: 8px; overflow: hidden; }
+    .faq-title { padding: 20px; background: #f5f1eb; cursor: pointer; font-weight: 600; display: flex; justify-content: space-between; align-items: center; transition: all 0.3s; }
+    .faq-item[open] .faq-title { background: rgba(195, 13, 24, 0.05); color: var(--red); }
+    .faq-title::after { content: '+'; font-size: 20px; }
+    .faq-item[open] .faq-title::after { content: '−'; }
+    .faq-content { padding: 20px; color: #666; line-height: 1.7; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="site-nav" id="nav" role="navigation" aria-label="Navegación principal">
+      <a class="brand" href="/" aria-label="Studio 13 - Inicio">
+        <img src="/logo1.PNG" alt="Studio 13" width="95" height="95" loading="eager">
+      </a>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="main-menu" aria-label="Abrir menú">Menú</button>
+      <div class="menu" id="main-menu" role="menubar">
+        <a href="/" class="nav-link" data-nav-target="inicio" role="menuitem">Inicio</a>
+        <a href="/pages/portafolio.html" class="nav-link" data-nav-target="portafolio" role="menuitem">Portafolio</a>
+        <a href="/pages/servicios.html" class="nav-link" data-nav-target="servicios" role="menuitem">Servicios</a>
+        <a href="/pages/colorimetria.html" class="nav-link active" data-nav-target="colorimetria" role="menuitem">Colorimetría</a>
+        <a href="/pages/novedades.html" class="nav-link" data-nav-target="novedades" role="menuitem">Novedades</a>
+      </div>
+      <a class="nav-cta" href="/pages/contacto.html" aria-label="Ir a contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero dark" style="background: url('/colorimetria5.jpeg') center/cover no-repeat; min-height: 70vh; display: flex; flex-direction: column; justify-content: center;">
+      <div style="position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(3, 3, 3, 0.92) 0%, rgba(3, 3, 3, 0.68) 48%, rgba(3, 3, 3, 0.28) 100%);"></div>
+      <div style="max-width: var(--max-width); margin: 0 auto; padding: 60px clamp(20px, 5vw, 60px); width: 100%;">
+        <span class="kicker" style="color: var(--champagne);">Línea Cultural</span>
+        <h1 style="margin: 16px 0 20px; max-width: 800px;">Colorimetría Amazónica</h1>
+        <p style="max-width: 600px; color: rgba(255, 255, 255, 0.82); font-size: clamp(16px, 1.8vw, 18px); line-height: 1.75;">Un espacio de Studio 13 para presentar obras, artistas, paletas y relatos visuales inspirados en la Amazonía.</p>
+      </div>
+    </section>
+
+    <!-- Qué es Colorimetría -->
+    <section class="section light">
+      <div style="max-width: var(--max-width); margin: 0 auto;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+          <div>
+            <h2 style="margin-bottom: 24px;">¿Qué es Colorimetría Amazónica?</h2>
+            <p style="color: #666; line-height: 1.8; margin-bottom: 20px;">Colorimetría es un análisis profundo de las paletas de color, la luz y la composición visual. En el contexto amazónico, es un tributo a los tonos, texturas y narrativas de nuestra región.</p>
+            <p style="color: #666; line-height: 1.8; margin-bottom: 20px;">Funciona como galería, museo virtual y punto de encuentro creativo para artistas, fotógrafos y visuales que conectan con la identidad cultural de la Amazonía peruana.</p>
+            <ul style="gap: 12px; display: flex; flex-direction: column;">
+              <li style="color: #666;"><strong>✓ Galería de arte:</strong> Obras seleccionadas y curatoriales</li>
+              <li style="color: #666;"><strong>✓ Paletas visuales:</strong> Análisis de color amazónico</li>
+              <li style="color: #666;"><strong>✓ Artistas destacados:</strong> Creadores de la región</li>
+              <li style="color: #666;"><strong>✓ Exposiciones:</strong> Temáticas y temporales</li>
+            </ul>
+          </div>
+          <img src="/colorimetria5.jpeg" alt="Colorimetría Amazónica" style="width: 100%; border-radius: 8px; box-shadow: 0 16px 44px rgba(17, 17, 17, 0.1);">
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería Colorimetría -->
+    <section class="section dark" style="background: linear-gradient(135deg, rgba(31, 122, 85, 0.2), rgba(217, 180, 111, 0.1));">
+      <div style="max-width: var(--max-width); margin: 0 auto;">
+        <h2 style="color: #ffffff; margin-bottom: 40px; text-align: center;">Galería de Obras</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+          <div style="background: rgba(255, 255, 255, 0.05); border-radius: 8px; overflow: hidden; backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1);">
+            <img src="/colorimetria3.jpeg" alt="Obra colorimetría 1" style="width: 100%; height: 250px; object-fit: cover;">
+            <div style="padding: 20px;">
+              <p style="color: var(--champagne); font-size: 12px; font-weight: 600; text-transform: uppercase;">Paleta Natural</p>
+              <h4 style="color: #ffffff; margin-top: 8px;">Tonos Tierra Amazónica</h4>
+              <p style="color: rgba(255, 255, 255, 0.7); font-size: 13px; margin-top: 8px;">Marrones, ocres y verdes naturales de la selva</p>
+            </div>
+          </div>
+          <div style="background: rgba(255, 255, 255, 0.05); border-radius: 8px; overflow: hidden; backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1);">
+            <img src="/colorimetria2.jpeg" alt="Obra colorimetría 2" style="width: 100%; height: 250px; object-fit: cover;">
+            <div style="padding: 20px;">
+              <p style="color: var(--champagne); font-size: 12px; font-weight: 600; text-transform: uppercase;">Artista Destac ado</p>
+              <h4 style="color: #ffffff; margin-top: 8px;">Memoria Visual</h4>
+              <p style="color: rgba(255, 255, 255, 0.7); font-size: 13px; margin-top: 8px;">Exploración de la identidad regional</p>
+            </div>
+          </div>
+          <div style="background: rgba(255, 255, 255, 0.05); border-radius: 8px; overflow: hidden; backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1);">
+            <img src="/colorimetria4.jpeg" alt="Obra colorimetría 3" style="width: 100%; height: 250px; object-fit: cover;">
+            <div style="padding: 20px;">
+              <p style="color: var(--champagne); font-size: 12px; font-weight: 600; text-transform: uppercase;">Exposición</p>
+              <h4 style="color: #ffffff; margin-top: 8px;">Luz Amazónica</h4>
+              <p style="color: rgba(255, 255, 255, 0.7); font-size: 13px; margin-top: 8px;">Reflejos y atmósferas de la selva</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proceso -->
+    <section class="section light">
+      <div style="max-width: var(--max-width); margin: 0 auto;">
+        <h2 style="margin-bottom: 48px; text-align: center;">Cómo funciona</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+          <div style="text-align: center;">
+            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--emerald), #1a6247); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #ffffff; font-size: 24px; font-weight: 800; margin: 0 auto 20px;">1</div>
+            <h4 style="margin-bottom: 12px;">Curación</h4>
+            <p style="color: #666; font-size: 14px;">Seleccionamos obras que resongan con la visión amazónica</p>
+          </div>
+          <div style="text-align: center;">
+            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--champagne), #b8884d); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #111; font-size: 24px; font-weight: 800; margin: 0 auto 20px;">2</div>
+            <h4 style="margin-bottom: 12px;">Análisis</h4>
+            <p style="color: #666; font-size: 14px;">Exploramos paletas, técnica y narrativa visual</p>
+          </div>
+          <div style="text-align: center;">
+            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--red), #8e0710); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #ffffff; font-size: 24px; font-weight: 800; margin: 0 auto 20px;">3</div>
+            <h4 style="margin-bottom: 12px;">Presentación</h4>
+            <p style="color: #666; font-size: 14px;">Exhibimos en galería virtual y eventos especiales</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section light">
+      <div style="max-width: 700px; margin: 0 auto;">
+        <h2 style="margin-bottom: 40px; text-align: center;">Preguntas Frecuentes</h2>
+        <div class="faq">
+          <details class="faq-item">
+            <summary class="faq-title">¿Puedo exhibir mi obra en Colorimetría?</summary>
+            <div class="faq-content">
+              Sí, aceptamos propuestas de artistas visuales. Contáctanos con tu portafolio y descrición de tu trabajo. Revisamos cada propuesta cuidadosamente para mantener la coherencia de la galería.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-title">¿Qué es exactamente una "paleta colorimétrica"?</summary>
+            <div class="faq-content">
+              Es el conjunto de colores, tonos y hues que dominan una obra o un ambiente visual. En Colorimetría Amazónica, analizamos cómo estos elementos cuentan historias de nuestra región.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-title">¿Se vende la obra que aparece en la galería?</summary>
+            <div class="faq-content">
+              Depende de cada artista. Algunas obras son para exposición y análisis cultural, otras están disponibles. Contáctanos para consultar.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-title">¿Hacen sesiones fotográficas para colorimetría personal?</summary>
+            <div class="faq-content">
+              Sí, ofrecemos sesiones de "colorimetría personal" donde analizamos tu paleta de color ideal, estilo visual y cómo potenciar tu presencia. Incluye retratos profesionales.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section dark" style="background: linear-gradient(135deg, rgba(195, 13, 24, 0.1), rgba(31, 122, 85, 0.08));">
+      <div style="max-width: var(--max-width); margin: 0 auto; text-align: center;">
+        <h2 style="color: #ffffff; margin-bottom: 20px;">Explora la galería</h2>
+        <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">¿Artista? ¿Coleccionista? ¿Simplemente interesado? Contáctanos.</p>
+        <a href="/pages/contacto.html" class="btn ghost">Conectar</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="footer-cta">
+        <span class="kicker" style="color: var(--champagne);">Cotización</span>
+        <h2>Hagamos visible tu próxima historia.</h2>
+        <p>Completa esta solicitud y abriremos WhatsApp con un mensaje profesional listo para enviar al equipo de Studio 13.</p>
+        <form id="whatsapp-form" class="contact-form" method="POST" novalidate>
+          <div class="form-field">
+            <label for="footer-name">Nombre</label>
+            <input id="footer-name" name="name" type="text" placeholder="Tu nombre completo" autocomplete="name" required aria-required="true">
+          </div>
+          <div class="form-field">
+            <label for="footer-phone">Teléfono</label>
+            <input id="footer-phone" name="phone" type="tel" placeholder="+51" autocomplete="tel" required aria-required="true">
+          </div>
+          <div class="form-field">
+            <label for="footer-service">Servicio</label>
+            <select id="footer-service" name="service" required aria-required="true">
+              <option value="">Selecciona un servicio</option>
+              <option value="Colorimetría personal">Colorimetría personal</option>
+              <option value="Exhibición de obra">Exhibición de obra</option>
+              <option value="Consultoría visual">Consultoría visual</option>
+              <option value="Otro">Otro</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="footer-date">Fecha tentativa</label>
+            <input id="footer-date" name="date" type="date" required aria-required="true">
+          </div>
+          <button class="btn primary" type="submit">Enviar por WhatsApp</button>
+        </form>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h3>Navegación</h3>
+          <ul role="list">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/pages/portafolio.html">Portafolio</a></li>
+            <li><a href="/pages/servicios.html">Servicios</a></li>
+            <li><a href="/pages/colorimetria.html">Colorimetría</a></li>
+            <li><a href="/pages/novedades.html">Novedades</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul role="list">
+            <li><a href="tel:+51986627685" data-contact="phone">+51 986 627 685</a></li>
+            <li><a href="mailto:studio13@gmail.com" data-contact="email">studio13@gmail.com</a></li>
+            <li><span data-contact="address">Pucallpa, Ucayali, Perú</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Horario</h3>
+          <ul role="list">
+            <li><span data-contact="schedule-weekdays">Lun - Vie: 10:00 - 18:00</span></li>
+            <li><span data-contact="schedule-saturday">Sab: 12:00 - 17:00</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Redes</h3>
+          <div class="social-links">
+            <a href="#" data-social="facebook" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="#" data-social="instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Studio 13. Todos los derechos reservados.</span>
+      <div class="footer-links">
+        <a href="#privacy">Privacidad</a>
+        <a href="#terms">Términos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/config.js" defer></script>
+  <script src="/js/navigation.js" defer></script>
+  <script src="/js/forms.js" defer></script>
+  <script src="/js/animations.js" defer></script>
+</body>
+</html>

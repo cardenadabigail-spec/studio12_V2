@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Novedades y artículos de Studio 13: tendencias fotográficas, tips visuales y proyectos destacados.">
+  <meta name="keywords" content="blog fotografía, novedades, tips visuales, Studio 13">
+  <meta property="og:title" content="Novedades | Studio 13">
+  <meta property="og:description" content="Blog y novedades de Studio 13">
+  <meta property="og:type" content="website">
+  <title>Novedades | Studio 13 - Blog y Artículos</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="/logo1.PNG">
+  <link rel="icon" href="/camera.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="site-nav" id="nav" role="navigation" aria-label="Navegación principal">
+      <a class="brand" href="/" aria-label="Studio 13 - Inicio">
+        <img src="/logo1.PNG" alt="Studio 13" width="95" height="95" loading="eager">
+      </a>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="main-menu" aria-label="Abrir menú">Menú</button>
+      <div class="menu" id="main-menu" role="menubar">
+        <a href="/" class="nav-link" data-nav-target="inicio" role="menuitem">Inicio</a>
+        <a href="/pages/portafolio.html" class="nav-link" data-nav-target="portafolio" role="menuitem">Portafolio</a>
+        <a href="/pages/servicios.html" class="nav-link" data-nav-target="servicios" role="menuitem">Servicios</a>
+        <a href="/pages/colorimetria.html" class="nav-link" data-nav-target="colorimetria" role="menuitem">Colorimetría</a>
+        <a href="/pages/novedades.html" class="nav-link active" data-nav-target="novedades" role="menuitem">Novedades</a>
+      </div>
+      <a class="nav-cta" href="/pages/contacto.html" aria-label="Ir a contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero dark" style="background: linear-gradient(135deg, rgba(195, 13, 24, 0.2), rgba(31, 122, 85, 0.1)); min-height: 50vh; display: flex; flex-direction: column; justify-content: center;">
+      <div style="max-width: var(--max-width); margin: 0 auto; padding: 60px clamp(20px, 5vw, 60px); width: 100%;">
+        <span class="kicker" style="color: var(--champagne);">Blog</span>
+        <h1 style="margin: 16px 0 20px; max-width: 800px;">Novedades y tendencias</h1>
+        <p style="max-width: 600px; color: rgba(255, 255, 255, 0.82); font-size: clamp(16px, 1.8vw, 18px); line-height: 1.75;">Artículos sobre fotografía profesional, tips visuales, proyectos destacados y cultura amazónica.</p>
+      </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="section light">
+      <div style="max-width: var(--max-width); margin: 0 auto;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; margin-bottom: 60px;">
+          
+          <!-- Artículo 1 -->
+          <article class="card" style="overflow: hidden; display: flex; flex-direction: column;">
+            <img src="/creativo.JPG" alt="Sesión de fotografía" style="width: 100%; height: 200px; object-fit: cover;">
+            <div style="padding: 30px; display: flex; flex-direction: column; gap: 16px; flex-grow: 1;">
+              <div>
+                <p style="color: var(--red); font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 8px;">Fotografía</p>
+                <h3 style="margin-bottom: 8px;">5 Tips para retratos con luz natural</h3>
+                <time style="color: #999; font-size: 13px; display: block;">15 de Mayo, 2026</time>
+              </div>
+              <p style="color: #666; font-size: 14px; line-height: 1.6;">Aprende a aprovechar la luz del día para retratos profesionales. Incluye técnicas, posicionamiento y momentos ideales del día.</p>
+              <a href="#" style="color: var(--red); font-weight: 700; font-size: 13px; text-transform: uppercase; text-decoration: none; margin-top: auto;">Leer más →</a>
+            </div>
+          </article>
+
+          <!-- Artículo 2 -->
+          <article class="card" style="overflow: hidden; display: flex; flex-direction: column;">
+            <img src="/evento.jpg" alt="Evento fotográfico" style="width: 100%; height: 200px; object-fit: cover;">
+            <div style="padding: 30px; display: flex; flex-direction: column; gap: 16px; flex-grow: 1;">
+              <div>
+                <p style="color: var(--emerald); font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 8px;">Eventos</p>
+                <h3 style="margin-bottom: 8px;">Cómo cobrar por fotografía de eventos</h3>
+                <time style="color: #999; font-size: 13px; display: block;">10 de Mayo, 2026</time>
+              </div>
+              <p style="color: #666; font-size: 14px; line-height: 1.6;">Guía completa para fotógrafos: cómo definir tarifas, paquetes y servicios adicionales para eventos corporativos y sociales.</p>
+              <a href="#" style="color: var(--red); font-weight: 700; font-size: 13px; text-transform: uppercase; text-decoration: none; margin-top: auto;">Leer más →</a>
+            </div>
+          </article>
+
+          <!-- Artículo 3 -->
+          <article class="card" style="overflow: hidden; display: flex; flex-direction: column;">
+            <img src="/colorimetria3.jpeg" alt="Colorimetría" style="width: 100%; height: 200px; object-fit: cover;">
+            <div style="padding: 30px; display: flex; flex-direction: column; gap: 16px; flex-grow: 1;">
+              <div>
+                <p style="color: var(--champagne); font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 8px;">Cultura Visual</p>
+                <h3 style="margin-bottom: 8px;">Paletas de color amazónico</h3>
+                <time style="color: #999; font-size: 13px; display: block;">5 de Mayo, 2026</time>
+              </div>
+              <p style="color: #666; font-size: 14px; line-height: 1.6;">Exploramos los tonos naturales de la Amazonía peruana y cómo estos inspiran nuestro trabajo creativo y fotografía editorial.</p>
+              <a href="#" style="color: var(--red); font-weight: 700; font-size: 13px; text-transform: uppercase; text-decoration: none; margin-top: auto;">Leer más →</a>
+            </div>
+          </article>
+
+          <!-- Artículo 4 -->
+          <article class="card" style="overflow: hidden; display: flex; flex-direction: column;">
+            <img src="/retrato.jpg" alt="Retrato profesional" style="width: 100%; height: 200px; object-fit: cover;">
+            <div style="padding: 30px; display: flex; flex-direction: column; gap: 16px; flex-grow: 1;">
+              <div>
+                <p style="color: var(--red); font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 8px;">Retratos</p>
+                <h3 style="margin-bottom: 8px;">Preparación para sesión fotográfica</h3>
+                <time style="color: #999; font-size: 13px; display: block;">1 de Mayo, 2026</time>
+              </div>
+              <p style="color: #666; font-size: 14px; line-height: 1.6;">Todo lo que necesitas saber antes de tu sesión: vestuario, maquillaje, poses y consejos para verte natural y confiado.</p>
+              <a href="#" style="color: var(--red); font-weight: 700; font-size: 13px; text-transform: uppercase; text-decoration: none; margin-top: auto;">Leer más →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Más artículos -->
+        <div style="text-align: center;">
+          <button style="padding: 12px 28px; border: 1px solid rgba(17, 17, 17, 0.2); border-radius: 999px; background: #f5f1eb; cursor: pointer; font-weight: 600; transition: all 0.3s;">Cargar más artículos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section class="section dark" style="background: linear-gradient(135deg, rgba(195, 13, 24, 0.1), rgba(31, 122, 85, 0.08));">
+      <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+        <h2 style="color: #ffffff; margin-bottom: 16px;">Suscríbete al blog</h2>
+        <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 30px;">Recibe artículos sobre fotografía, tips visuales y novedades directamente en tu correo.</p>
+        <form style="display: flex; gap: 12px;">
+          <input type="email" placeholder="tu@email.com" style="flex: 1; padding: 12px 16px; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 8px; background: rgba(255, 255, 255, 0.05); color: #ffffff; font-family: var(--font-body);" required>
+          <button type="submit" class="btn primary" style="flex-shrink: 0;">Suscribir</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="footer-cta">
+        <span class="kicker" style="color: var(--champagne);">Cotización</span>
+        <h2>Hagamos visible tu próxima historia.</h2>
+        <p>Completa esta solicitud y abriremos WhatsApp con un mensaje profesional listo para enviar al equipo de Studio 13.</p>
+        <form id="whatsapp-form" class="contact-form" method="POST" novalidate>
+          <div class="form-field">
+            <label for="footer-name">Nombre</label>
+            <input id="footer-name" name="name" type="text" placeholder="Tu nombre completo" autocomplete="name" required aria-required="true">
+          </div>
+          <div class="form-field">
+            <label for="footer-phone">Teléfono</label>
+            <input id="footer-phone" name="phone" type="tel" placeholder="+51" autocomplete="tel" required aria-required="true">
+          </div>
+          <div class="form-field">
+            <label for="footer-service">Servicio</label>
+            <select id="footer-service" name="service" required aria-required="true">
+              <option value="">Selecciona un servicio</option>
+              <option value="Retrato premium">Retrato premium</option>
+              <option value="Evento social">Evento social</option>
+              <option value="Fotografía corporativa">Fotografía corporativa</option>
+              <option value="Colorimetría Amazónica">Colorimetría Amazónica</option>
+              <option value="Producción creativa">Producción creativa</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="footer-date">Fecha tentativa</label>
+            <input id="footer-date" name="date" type="date" required aria-required="true">
+          </div>
+          <button class="btn primary" type="submit">Enviar por WhatsApp</button>
+        </form>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h3>Navegación</h3>
+          <ul role="list">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/pages/portafolio.html">Portafolio</a></li>
+            <li><a href="/pages/servicios.html">Servicios</a></li>
+            <li><a href="/pages/colorimetria.html">Colorimetría</a></li>
+            <li><a href="/pages/novedades.html">Novedades</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul role="list">
+            <li><a href="tel:+51986627685" data-contact="phone">+51 986 627 685</a></li>
+            <li><a href="mailto:studio13@gmail.com" data-contact="email">studio13@gmail.com</a></li>
+            <li><span data-contact="address">Pucallpa, Ucayali, Perú</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Horario</h3>
+          <ul role="list">
+            <li><span data-contact="schedule-weekdays">Lun - Vie: 10:00 - 18:00</span></li>
+            <li><span data-contact="schedule-saturday">Sab: 12:00 - 17:00</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Redes</h3>
+          <div class="social-links">
+            <a href="#" data-social="facebook" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="#" data-social="instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Studio 13. Todos los derechos reservados.</span>
+      <div class="footer-links">
+        <a href="#privacy">Privacidad</a>
+        <a href="#terms">Términos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/config.js" defer></script>
+  <script src="/js/navigation.js" defer></script>
+  <script src="/js/forms.js" defer></script>
+  <script src="/js/animations.js" defer></script>
+</body>
+</html>

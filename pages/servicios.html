@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Servicios profesionales de fotografía de Studio 13: retratos, eventos, colorimetría, producción creativa.">
+  <meta name="keywords" content="servicios fotografía, retratos profesionales, eventos, Studio 13">
+  <meta property="og:title" content="Servicios | Studio 13">
+  <meta property="og:description" content="Servicios fotográficos profesionales de Studio 13 en Pucallpa">
+  <meta property="og:type" content="website">
+  <title>Servicios | Studio 13 - Fotografía Premium</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="/logo1.PNG">
+  <link rel="icon" href="/camera.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="site-nav" id="nav" role="navigation" aria-label="Navegación principal">
+      <a class="brand" href="/" aria-label="Studio 13 - Inicio">
+        <img src="/logo1.PNG" alt="Studio 13" width="95" height="95" loading="eager">
+      </a>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="main-menu" aria-label="Abrir menú">Menú</button>
+      <div class="menu" id="main-menu" role="menubar">
+        <a href="/" class="nav-link" data-nav-target="inicio" role="menuitem">Inicio</a>
+        <a href="/pages/portafolio.html" class="nav-link" data-nav-target="portafolio" role="menuitem">Portafolio</a>
+        <a href="/pages/servicios.html" class="nav-link active" data-nav-target="servicios" role="menuitem">Servicios</a>
+        <a href="/pages/colorimetria.html" class="nav-link" data-nav-target="colorimetria" role="menuitem">Colorimetría</a>
+        <a href="/pages/novedades.html" class="nav-link" data-nav-target="novedades" role="menuitem">Novedades</a>
+      </div>
+      <a class="nav-cta" href="/pages/contacto.html" aria-label="Ir a contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero dark" style="background: url('/fondo1.jpeg') center/cover no-repeat; min-height: 60vh; display: flex; flex-direction: column; justify-content: center;">
+      <div style="position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(3, 3, 3, 0.92) 0%, rgba(3, 3, 3, 0.68) 48%, rgba(3, 3, 3, 0.28) 100%);"></div>
+      <div style="max-width: var(--max-width); margin: 0 auto; padding: 60px clamp(20px, 5vw, 60px); width: 100%;">
+        <span class="kicker" style="color: var(--champagne);">Servicios</span>
+        <h1 style="margin: 16px 0 20px; max-width: 800px;">Soluciones visuales para cada momento.</h1>
+        <p style="max-width: 600px; color: rgba(255, 255, 255, 0.82); font-size: clamp(16px, 1.8vw, 18px); line-height: 1.75;">Servicios pensados para vender, recordar, presentar y conectar con una audiencia real.</p>
+      </div>
+    </section>
+
+    <!-- Servicios Grid -->
+    <section class="section light">
+      <div style="max-width: var(--max-width); margin: 0 auto;">
+        <div class="service-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px;">
+          
+          <!-- Servicio 1: Retratos -->
+          <article class="card" style="padding: 40px 30px; display: flex; flex-direction: column; gap: 20px;">
+            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--red), #8e0710); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #ffffff; font-size: 28px; font-weight: 800;">01</div>
+            <div>
+              <h3 style="margin-bottom: 12px;">Fotografía Profesional</h3>
+              <p style="color: #666; font-size: 15px; line-height: 1.6; margin-bottom: 24px;">Retratos, books, familia, quinceaños, bodas y sesiones personalizadas con dirección de pose, luz y estilo.</p>
+              <ul style="list-style: none; gap: 8px; display: flex; flex-direction: column; margin-bottom: 24px;">
+                <li style="color: #666; font-size: 14px;">✓ Dirección visual completa</li>
+                <li style="color: #666; font-size: 14px;">✓ Edición profesional</li>
+                <li style="color: #666; font-size: 14px;">✓ Descarga en alta resolución</li>
+              </ul>
+            </div>
+            <a href="/pages/contacto.html" class="btn primary" style="margin-top: auto;">Cotizar sesión</a>
+          </article>
+
+          <!-- Servicio 2: Eventos -->
+          <article class="card" style="padding: 40px 30px; display: flex; flex-direction: column; gap: 20px;">
+            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--emerald), #1a6247); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #ffffff; font-size: 28px; font-weight: 800;">02</div>
+            <div>
+              <h3 style="margin-bottom: 12px;">Eventos y Empresas</h3>
+              <p style="color: #666; font-size: 15px; line-height: 1.6; margin-bottom: 24px;">Cobertura para activaciones, reuniones, marcas, instituciones y contenidos comerciales listos para publicar.</p>
+              <ul style="list-style: none; gap: 8px; display: flex; flex-direction: column; margin-bottom: 24px;">
+                <li style="color: #666; font-size: 14px;">✓ Cobertura completa</li>
+                <li style="color: #666; font-size: 14px;">✓ Contenido listo para redes</li>
+                <li style="color: #666; font-size: 14px;">✓ Reportaje profesional</li>
+              </ul>
+            </div>
+            <a href="/pages/contacto.html" class="btn primary" style="margin-top: auto;">Planear evento</a>
+          </article>
+
+          <!-- Servicio 3: Colorimetría -->
+          <article class="card" style="padding: 40px 30px; display: flex; flex-direction: column; gap: 20px;">
+            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--champagne), #b8884d); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #111; font-size: 28px; font-weight: 800;">03</div>
+            <div>
+              <h3 style="margin-bottom: 12px;">Arte y Colorimetría</h3>
+              <p style="color: #666; font-size: 15px; line-height: 1.6; margin-bottom: 24px;">Espacios para artistas, exposiciones, registro de obra y experiencias visuales conectadas con cultura amazónica.</p>
+              <ul style="list-style: none; gap: 8px; display: flex; flex-direction: column; margin-bottom: 24px;">
+                <li style="color: #666; font-size: 14px;">✓ Galería virtual</li>
+                <li style="color: #666; font-size: 14px;">✓ Registro de obra</li>
+                <li style="color: #666; font-size: 14px;">✓ Exposiciones curatoriales</li>
+              </ul>
+            </div>
+            <a href="/pages/colorimetria.html" class="btn primary" style="margin-top: auto;">Explorar</a>
+          </article>
+
+          <!-- Servicio 4: Producción Creativa -->
+          <article class="card" style="padding: 40px 30px; display: flex; flex-direction: column; gap: 20px; grid-column: span 1;">
+            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #d71924, var(--red)); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #ffffff; font-size: 28px; font-weight: 800;">04</div>
+            <div>
+              <h3 style="margin-bottom: 12px;">Producción Creativa</h3>
+              <p style="color: #666; font-size: 15px; line-height: 1.6; margin-bottom: 24px;">Campañas, artistas y contenido comercial de alto impacto con concepto, dirección y post-producción premium.</p>
+              <ul style="list-style: none; gap: 8px; display: flex; flex-direction: column; margin-bottom: 24px;">
+                <li style="color: #666; font-size: 14px;">✓ Concepto creativo</li>
+                <li style="color: #666; font-size: 14px;">✓ Ejecución profesional</li>
+                <li style="color: #666; font-size: 14px;">✓ Post-producción avanzada</li>
+              </ul>
+            </div>
+            <a href="/pages/contacto.html" class="btn primary" style="margin-top: auto;">Crear proyecto</a>
+          </article>
+        </div>
+
+        <!-- Destacado: Servicios Premium -->
+        <div style="margin-top: 80px; padding: 60px 40px; background: linear-gradient(135deg, rgba(195, 13, 24, 0.08), rgba(31, 122, 85, 0.08)); border-radius: 8px; text-align: center;">
+          <span class="kicker" style="color: var(--red); justify-content: center;">Paquetes Premium</span>
+          <h2 style="margin: 16px 0 24px;">Personalizamos cada proyecto</h2>
+          <p style="max-width: 600px; margin: 0 auto 30px; color: #666; line-height: 1.7;">Cada cliente y proyecto es único. Nos encanta trabajar bajo medida para crear experiencias visuales que realmente funcionan.</p>
+          <a href="/pages/contacto.html" class="btn primary">Consultar opciones personalizadas</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section dark" style="background: linear-gradient(135deg, rgba(195, 13, 24, 0.1), rgba(31, 122, 85, 0.08));">
+      <div style="max-width: var(--max-width); margin: 0 auto; text-align: center;">
+        <h2 style="color: #ffffff; margin-bottom: 20px;">¿No sabes qué servicio necesitas?</h2>
+        <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">Te asesoramos gratuitamente para encontrar la mejor solución para tu proyecto.</p>
+        <a href="/pages/contacto.html" class="btn ghost">Agendar consulta</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="footer-cta">
+        <span class="kicker" style="color: var(--champagne);">Cotización</span>
+        <h2>Hagamos visible tu próxima historia.</h2>
+        <p>Completa esta solicitud y abriremos WhatsApp con un mensaje profesional listo para enviar al equipo de Studio 13.</p>
+        <form id="whatsapp-form" class="contact-form" method="POST" novalidate>
+          <div class="form-field">
+            <label for="footer-name">Nombre</label>
+            <input id="footer-name" name="name" type="text" placeholder="Tu nombre completo" autocomplete="name" required aria-required="true">
+          </div>
+          <div class="form-field">
+            <label for="footer-phone">Teléfono</label>
+            <input id="footer-phone" name="phone" type="tel" placeholder="+51" autocomplete="tel" required aria-required="true">
+          </div>
+          <div class="form-field">
+            <label for="footer-service">Servicio</label>
+            <select id="footer-service" name="service" required aria-required="true">
+              <option value="">Selecciona un servicio</option>
+              <option value="Retrato premium">Retrato premium</option>
+              <option value="Evento social">Evento social</option>
+              <option value="Fotografía corporativa">Fotografía corporativa</option>
+              <option value="Colorimetría Amazónica">Colorimetría Amazónica</option>
+              <option value="Producción creativa">Producción creativa</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="footer-date">Fecha tentativa</label>
+            <input id="footer-date" name="date" type="date" required aria-required="true">
+          </div>
+          <button class="btn primary" type="submit">Enviar por WhatsApp</button>
+        </form>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h3>Navegación</h3>
+          <ul role="list">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/pages/portafolio.html">Portafolio</a></li>
+            <li><a href="/pages/servicios.html">Servicios</a></li>
+            <li><a href="/pages/colorimetria.html">Colorimetría</a></li>
+            <li><a href="/pages/novedades.html">Novedades</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul role="list">
+            <li><a href="tel:+51986627685" data-contact="phone">+51 986 627 685</a></li>
+            <li><a href="mailto:studio13@gmail.com" data-contact="email">studio13@gmail.com</a></li>
+            <li><span data-contact="address">Pucallpa, Ucayali, Perú</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Horario</h3>
+          <ul role="list">
+            <li><span data-contact="schedule-weekdays">Lun - Vie: 10:00 - 18:00</span></li>
+            <li><span data-contact="schedule-saturday">Sab: 12:00 - 17:00</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Redes</h3>
+          <div class="social-links">
+            <a href="#" data-social="facebook" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="#" data-social="instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Studio 13. Todos los derechos reservados.</span>
+      <div class="footer-links">
+        <a href="#privacy">Privacidad</a>
+        <a href="#terms">Términos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/config.js" defer></script>
+  <script src="/js/navigation.js" defer></script>
+  <script src="/js/forms.js" defer></script>
+  <script src="/js/animations.js" defer></script>
+</body>
+</html>

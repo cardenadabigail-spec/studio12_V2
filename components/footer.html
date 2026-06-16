@@ -1,0 +1,126 @@
+<!-- Footer Profesional - Compartido en todas las páginas -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-main">
+    
+    <!-- CTA Principal -->
+    <div class="footer-cta">
+      <span class="kicker">Cotización</span>
+      <h2>Hagamos visible tu próxima historia.</h2>
+      <p>Completa esta solicitud y abriremos WhatsApp con un mensaje profesional listo para enviar al equipo de Studio 13.</p>
+      
+      <form id="whatsapp-form" class="contact-form" method="POST" novalidate>
+        <div class="form-field">
+          <label for="footer-name">Nombre</label>
+          <input 
+            id="footer-name" 
+            name="name" 
+            type="text" 
+            placeholder="Tu nombre completo" 
+            autocomplete="name" 
+            required 
+            aria-required="true">
+        </div>
+
+        <div class="form-field">
+          <label for="footer-phone">Teléfono</label>
+          <input 
+            id="footer-phone" 
+            name="phone" 
+            type="tel" 
+            placeholder="+51" 
+            autocomplete="tel" 
+            required 
+            aria-required="true">
+        </div>
+
+        <div class="form-field">
+          <label for="footer-service">Servicio</label>
+          <select id="footer-service" name="service" required aria-required="true">
+            <option value="">Selecciona un servicio</option>
+            <option value="Retrato premium">Retrato premium</option>
+            <option value="Evento social">Evento social</option>
+            <option value="Fotografía corporativa">Fotografía corporativa</option>
+            <option value="Colorimetría Amazónica">Colorimetría Amazónica</option>
+            <option value="Producción creativa">Producción creativa</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="footer-date">Fecha tentativa</label>
+          <input 
+            id="footer-date" 
+            name="date" 
+            type="date" 
+            required 
+            aria-required="true">
+        </div>
+
+        <button class="btn primary" type="submit" aria-label="Enviar cotización por WhatsApp">
+          Enviar por WhatsApp
+        </button>
+      </form>
+    </div>
+
+    <!-- Columnas de información -->
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h3>Navegación</h3>
+        <ul role="list">
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/pages/portafolio.html">Portafolio</a></li>
+          <li><a href="/pages/servicios.html">Servicios</a></li>
+          <li><a href="/pages/colorimetria.html">Colorimetría</a></li>
+          <li><a href="/pages/novedades.html">Novedades</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contacto</h3>
+        <ul role="list">
+          <li><a href="tel:+51986627685" data-contact="phone">+51 986 627 685</a></li>
+          <li><a href="mailto:studio13@gmail.com" data-contact="email">studio13@gmail.com</a></li>
+          <li><span data-contact="address">Pucallpa, Ucayali, Perú</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Horario</h3>
+        <ul role="list">
+          <li><span data-contact="schedule-weekdays">Lun - Vie: 10:00 - 18:00</span></li>
+          <li><span data-contact="schedule-saturday">Sab: 12:00 - 17:00</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Redes Sociales</h3>
+        <div class="social-links">
+          <a href="#" data-social="facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+          <a href="#" data-social="instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <span>© 2026 Studio 13. Todos los derechos reservados.</span>
+    <div class="footer-links">
+      <a href="#privacy">Privacidad</a>
+      <a href="#terms">Términos</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox Modal para galería -->
+<div id="portfolio-lightbox" class="portfolio-lightbox" hidden role="dialog" aria-modal="true" aria-label="Vista ampliada del portafolio">
+  <div class="lightbox-backdrop" data-lightbox-close></div>
+  <div class="lightbox-panel">
+    <button type="button" class="lightbox-close" data-lightbox-close aria-label="Cerrar galería">×</button>
+    <button type="button" class="lightbox-arrow prev" data-lightbox-prev aria-label="Foto anterior">‹</button>
+    <button type="button" class="lightbox-arrow next" data-lightbox-next aria-label="Foto siguiente">›</button>
+    <figure>
+      <img class="lightbox-img" src="" alt="" loading="lazy">
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+</div>
